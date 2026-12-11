@@ -256,6 +256,10 @@ p { margin: 0 0 1.1em; }
 .support h2 { font-size: calc(1.9rem - 1pt); }
 .support .prose p { font-size: calc(17px - 1pt); }
 
+.eyebrow.subgroup { margin: 32px 0 16px; }
+.person h3 a { color: var(--text); }
+.person h3 a:hover { color: var(--accent); }
+
 /* ---------- Publications ---------- */
 
 .pubs { list-style: none; padding: 0; margin: 0; }
