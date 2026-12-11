@@ -129,6 +129,10 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   letter-spacing: 0.04em;
   margin: 0;
 }
+.hero .affil a { color: inherit; }
+.hero .affil a:hover { color: var(--accent); }
+.pi h2 a { color: var(--text); }
+.pi h2 a:hover { color: var(--accent); }
 
 .hero .kicker {
   color: var(--accent);
