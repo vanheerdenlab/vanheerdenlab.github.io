@@ -131,8 +131,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .hero .affil a { color: inherit; }
 .hero .affil a:hover { color: var(--accent); }
-.pi h2 a { color: var(--text); }
-.pi h2 a:hover { color: var(--accent); }
+.pi .role a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
 .hero .kicker {
   color: var(--accent);
