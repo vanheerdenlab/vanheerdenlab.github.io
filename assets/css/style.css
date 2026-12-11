@@ -301,6 +301,8 @@ p { margin: 0 0 1.1em; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
 .site-footer p { margin: 0 0 4px; }
 .site-footer strong { color: var(--text); font-weight: 600; }
+.site-footer .wrap > div:first-child a { color: inherit; }
+.site-footer .wrap > div:first-child a:hover { color: var(--accent); }
 
 /* ---------- Small screens ---------- */
 
