@@ -142,6 +142,11 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   margin: 0 0 16px;
 }
 
+/* Logo lockup in the hero */
+.hero h1.hero-title { margin: 0 0 26px; line-height: 0; }
+.hero-lockup { display: block; width: min(100%, 560px); height: auto; }
+
+
 /* ---------- States, rates and fates ---------- */
 
 .triad {
@@ -298,7 +303,10 @@ p { margin: 0 0 1.1em; }
   font-size: 0.88rem;
   padding: 40px 0;
 }
-.site-footer .wrap { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.site-footer .wrap { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 32px; }
+.site-footer .wrap > div:last-child { justify-self: end; }
+.footer-logo img { display: block; width: 104px; height: auto; opacity: 0.9; transition: opacity 0.2s; }
+.footer-logo a:hover img { opacity: 1; }
 .site-footer p { margin: 0 0 4px; }
 .site-footer strong { color: var(--text); font-weight: 600; }
 .site-footer .wrap > div:first-child a { color: inherit; }
@@ -307,6 +315,9 @@ p { margin: 0 0 1.1em; }
 /* ---------- Small screens ---------- */
 
 @media (max-width: 720px) {
+  .site-footer .wrap { grid-template-columns: 1fr; gap: 20px; }
+  .site-footer .wrap > div:last-child { justify-self: start; }
+  .footer-logo { order: 3; }
   body { font-size: 16px; }
   .site-header { position: static; }
   .site-header .wrap { padding-top: 12px; padding-bottom: 12px; gap: 8px; }
